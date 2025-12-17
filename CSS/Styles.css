@@ -1,0 +1,179 @@
+/* ===========================
+RESET
+=========================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+}
+
+/* ===========================
+VARIABLES
+=========================== */
+:root {
+  --color-primary: rgb(168, 230, 207);
+  --font-family-primary: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* ===========================
+BASE
+=========================== */
+body {
+  font-family: var(--font-family-primary);
+  background: rgb(245, 241, 241);
+}
+
+/* ===========================
+HEADER / NAV
+=========================== */
+.encabezado {
+  background: var(--color-primary);
+  text-align: center;
+  padding: 0.8rem;
+}
+
+nav {
+  background: var(--color-primary);
+  padding: 0.8rem;
+}
+
+.nav-list {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.nav-list a {
+  color: rgb(0, 0, 0);
+  font-weight: 700;
+}
+
+.nav-list a:hover {
+  color: rgb(255, 0, 0);
+}
+
+/* ===========================
+GALERÍA
+=========================== */
+.galeria {
+  max-width: 1100px;
+  margin: auto;
+  padding: 0.8rem 0.8rem 0.3rem;
+  text-align: center;
+}
+
+.galeria h2 {
+  margin-bottom: 0.8rem;
+}
+
+.grid-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+  padding: 0.2rem 0;
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 25px;
+}
+
+/* ===========================
+SERVICIOS
+=========================== */
+.servicios {
+  max-width: 1100px;
+  margin: auto;
+  padding: 0.3rem 0.8rem 0.8rem;
+  text-align: center;
+}
+
+.servicios h2 {
+  margin-bottom: 1rem;
+}
+
+.lista-servicio {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.lista {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+.lista p {
+  margin-bottom: 1rem;
+}
+
+.btn {
+  margin-top: 0.5rem;
+  padding: 0.3rem 0.8rem;
+  background: var(--color-primary);
+  border-radius: 20px;
+  border: none;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.btn:hover {
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* ===========================
+INFORMACIÓN
+=========================== */
+.informacion {
+  background: rgb(250, 192, 116);
+  max-width: 1100px;
+  margin: 1.5rem auto;
+  padding: 1.5rem;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.informacion h2 {
+  margin-bottom: 0.5rem;
+}
+
+/* ===========================
+FOOTER
+=========================== */
+.layout {
+  background: var(--color-primary);
+}
+
+.layout h6 {
+  text-align: center;
+  padding: 0.5rem;
+}
+
+/* ===========================
+MEDIA QUERIES
+=========================== */
+
+/* Mobile (0 – 767px) */
+@media (max-width: 767px) {
+
+  .nav-list {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+
+  .grid-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .lista-servicio {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+  }
+}
